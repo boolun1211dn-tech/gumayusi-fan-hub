@@ -71,7 +71,26 @@ window.MEDIA={
   "f3341c33fa8c8a463b962de1cd8499df": "media/f3341c33fa8c8a463b962de1cd8499df.jpg",
   "f574c7e4db1d255dd14884afcbc4a11b": "media/f574c7e4db1d255dd14884afcbc4a11b.jpg",
   "f9473a4b800711f6240f016fd5fbbc91": "media/f9473a4b800711f6240f016fd5fbbc91.jpg",
-  "fee478fb65b4c0448f41f8617fdc44ab": "media/fee478fb65b4c0448f41f8617fdc44ab.jpg"
+  "fee478fb65b4c0448f41f8617fdc44ab": "media/fee478fb65b4c0448f41f8617fdc44ab.jpg",
+  "0f8ad918a2707fbf1ddc8807e2d5f305": "media/0f8ad918a2707fbf1ddc8807e2d5f305.jpg",
+  "5f38c96097279ea2154a483d993dc955": "media/5f38c96097279ea2154a483d993dc955.jpg",
+  "4134cc45f48228a3a83d1e22c5180730": "media/4134cc45f48228a3a83d1e22c5180730.jpg",
+  "83df74b7a15fb49ced0269914cd4b6c9": "media/83df74b7a15fb49ced0269914cd4b6c9.jpg",
+  "194658b4b0a8fa726f1b9c173faf49db": "media/194658b4b0a8fa726f1b9c173faf49db.jpg",
+  "c4ea3dae114c2df46770d62785aed986": "media/c4ea3dae114c2df46770d62785aed986.jpg",
+  "d0f1d7a950a226d9bef4c447680fa208": "media/d0f1d7a950a226d9bef4c447680fa208.jpg",
+  "81bd7c2d345efd32f10fdcbbc0a6b71f": "media/81bd7c2d345efd32f10fdcbbc0a6b71f.jpg",
+  "1cb19a9c690d4f63d7b3d724119472e4": "media/1cb19a9c690d4f63d7b3d724119472e4.jpg",
+  "83999beec426cfbf4a8c8dc87ee89b4e": "media/83999beec426cfbf4a8c8dc87ee89b4e.jpg",
+  "37b9967e98d2faba2747d311884c1f39": "media/37b9967e98d2faba2747d311884c1f39.jpg",
+  "5b8af5ed34de2200cb48085956d7bf02": "media/5b8af5ed34de2200cb48085956d7bf02.jpg",
+  "488191feaed4243032ea150eb5d9564f": "media/488191feaed4243032ea150eb5d9564f.jpg",
+  "fd5b9026d501a49f35a4b5094a73b000": "media/fd5b9026d501a49f35a4b5094a73b000.jpg",
+  "ef9dff8762d50886e3c2b0cdf74b298b": "media/ef9dff8762d50886e3c2b0cdf74b298b.jpg",
+  "48c55400b785ce58e6b925eebfa8ab19": "media/48c55400b785ce58e6b925eebfa8ab19.jpg",
+  "5a07367f89bdd8fe48bfbc7973a653db": "media/5a07367f89bdd8fe48bfbc7973a653db.jpg",
+  "e8f15826afbbb50dacdaca669025d6d6": "media/e8f15826afbbb50dacdaca669025d6d6.jpg",
+  "c2bff22e450f055646dab3bbb627112e": "media/c2bff22e450f055646dab3bbb627112e.jpg"
 };
 window.STATIC={
   "photos": {
@@ -386,30 +405,30 @@ window.STATIC={
   ],
   "champs": {
     "Aphelios": {
-      "assetId": "887ad6a74f69d8b080881c299cacfe6c"
+      "assetId": "0f8ad918a2707fbf1ddc8807e2d5f305"
     },
     "Ashe": {
-      "assetId": "57440a29cdca7c850aaf4d35783a2040"
+      "assetId": "5f38c96097279ea2154a483d993dc955"
     },
     "Caitlyn": {
-      "assetId": "eb984202aca40bfbe7a4b986ee8b86a5"
+      "assetId": "4134cc45f48228a3a83d1e22c5180730"
     },
     "Corki": {
-      "assetId": "d1ccb019658bfd33ea3f0e45397bf521"
+      "assetId": "83df74b7a15fb49ced0269914cd4b6c9"
     },
     "Jhin": {
-      "assetId": "76e65922f0bb678e0527397185066d66"
+      "assetId": "c4ea3dae114c2df46770d62785aed986"
     },
     "Jinx": {
-      "assetId": "42395eaa24fddcbf5555e94633353470",
+      "assetId": "d0f1d7a950a226d9bef4c447680fa208",
       "skin": "T1 Jinx",
       "tileId": "6806c985ba098aa76f78989b20471eed"
     },
     "Kalista": {
-      "assetId": "6f45785dd3151ce1e6b8017f39d6f33e"
+      "assetId": "81bd7c2d345efd32f10fdcbbc0a6b71f"
     },
     "KogMaw": {
-      "assetId": "485be979476949b42aec63cd0cf4fb38"
+      "assetId": "1cb19a9c690d4f63d7b3d724119472e4"
     },
     "load-Aphelios": {
       "assetId": "f3341c33fa8c8a463b962de1cd8499df"
@@ -434,40 +453,43 @@ window.STATIC={
       "assetId": "718ee475f0ea0e9c736a7a3945eb6753"
     },
     "Lucian": {
-      "assetId": "ba0552332cfbbc7f55f02d5fb4ee575a"
+      "assetId": "83999beec426cfbf4a8c8dc87ee89b4e"
     },
     "Mel": {
-      "assetId": "6139340efe8d82e457ddd801292ae845"
+      "assetId": "37b9967e98d2faba2747d311884c1f39"
     },
     "MissFortune": {
-      "assetId": "2ded30b59170e762b44301f4ce33537a",
+      "assetId": "5b8af5ed34de2200cb48085956d7bf02",
       "skin": "MVP T1 Miss Fortune",
       "tileId": "d935b862a239992f30f108e90ac2462f"
     },
     "Senna": {
-      "assetId": "60260c079bceb65765ebf3b34711f08f"
+      "assetId": "488191feaed4243032ea150eb5d9564f"
     },
     "Seraphine": {
-      "assetId": "6293c7480f701f1e7747ab58591bf06a"
+      "assetId": "fd5b9026d501a49f35a4b5094a73b000"
     },
     "Varus": {
-      "assetId": "dc49aa3bac13c36f681c79f5e21f7da1",
+      "assetId": "ef9dff8762d50886e3c2b0cdf74b298b",
       "skin": "T1 Varus",
       "tileId": "e819eb06e969a22bc363bd74095f32a0"
     },
     "Xayah": {
-      "assetId": "6c80f20a503360b2b35145424bea7fd3"
+      "assetId": "48c55400b785ce58e6b925eebfa8ab19"
     },
     "Yunara": {
-      "assetId": "d336d8af49443191d5da487842add2ee",
+      "assetId": "5a07367f89bdd8fe48bfbc7973a653db",
       "skin": "T1 Yunara",
       "tileId": "7179b3919ceadcae8eb13bad8c8d7de1"
     },
     "Zeri": {
-      "assetId": "5b7d9b0b032a5192188620de7fa79a63"
+      "assetId": "e8f15826afbbb50dacdaca669025d6d6"
     },
     "Ziggs": {
-      "assetId": "deca39b019f18694d1b7770ef5e0f756"
+      "assetId": "c2bff22e450f055646dab3bbb627112e"
+    },
+    "Draven": {
+      "assetId": "194658b4b0a8fa726f1b9c173faf49db"
     }
   },
   "status": {

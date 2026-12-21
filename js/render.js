@@ -10,7 +10,9 @@ function champSrc(key){ const a=champImg[key]; return a&&/^[0-9a-f]{32}$/.test(a
 function champEl(id,cls){
   const box=el("span","ch "+(cls||"")); const src=champSrc(id); const nm=CNAME[id]||id;
   if(src){ const i=el("img"); i.src=src; i.alt=""; i.loading="lazy"; box.appendChild(i); }
-  else box.appendChild(el("span","mono",nm.slice(0,2)));
+  else { /* tướng chưa có ảnh trong media: lấy ảnh của Riot, không được thì hiện 2 chữ đầu */
+    const i=el("img"); i.alt=""; i.loading="lazy"; i.onerror=()=>i.replaceWith(el("span","mono",nm.slice(0,2)));
+    i.src="https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/"+id+".png"; box.appendChild(i); }
   box.title=nm; return box;
 }
 function kdaOf(list){ let k=0,d=0,a=0; list.forEach(s=>{const [x,y,z]=s.split("/").map(Number); k+=x; d+=y; a+=z;}); return {k,d,a,r:(k+a)/Math.max(1,d)}; }

@@ -370,10 +370,10 @@ dialog.ed::backdrop{background:rgba(8,8,10,.82)}
 .db-r .src{margin:0}
 @media (max-width:760px){.debut{grid-template-columns:1fr}}
 /* champion chip */
-.ch{display:inline-grid;place-items:center;width:40px;height:40px;flex:none;overflow:hidden;background:#2c2c31;color:#fff;border:2px solid #3a3a41}
+.ch{display:inline-grid;place-items:center;width:48px;height:48px;flex:none;overflow:hidden;background:#2c2c31;color:#fff;border:2px solid #3a3a41}
 .ch img{width:100%;height:100%;object-fit:cover}
 .ch .mono{font:700 15px var(--display);letter-spacing:.02em}
-.ch.sm{width:30px;height:30px}.ch.sm .mono{font-size:12px}
+.ch.sm{width:38px;height:38px}.ch.sm .mono{font-size:12px}
 .ch.lg{width:96px;height:96px}.ch.lg .mono{font-size:30px}
 
 /* events (match history) */
