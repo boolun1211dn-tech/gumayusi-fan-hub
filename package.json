@@ -1,0 +1,10 @@
+{
+  "name": "gumayusi-fan-hub",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "update-stats": "node scripts/update-stats.mjs"
+  }
+}
