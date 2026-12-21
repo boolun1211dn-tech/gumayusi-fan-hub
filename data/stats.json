@@ -1,0 +1,135 @@
+{
+  "source": "https://gol.gg/players/player-stats/3247/season-ALL/split-ALL/tournament-ALL/champion-ALL/",
+  "updatedAt": "2026-12-21T13:02:53.939Z",
+  "career": {
+    "games": 859,
+    "wins": 552,
+    "losses": 307,
+    "winRate": 64.3,
+    "kda": 4.5,
+    "dpm": 657.3,
+    "dmgPct": 26.7,
+    "kp": 66.8,
+    "csm": 9.7,
+    "gpm": 464,
+    "vspm": 1.41,
+    "champs": [
+      {
+        "name": "Xayah",
+        "games": 73,
+        "winRate": 74,
+        "kda": 5.3
+      },
+      {
+        "name": "Varus",
+        "games": 70,
+        "winRate": 74.3,
+        "kda": 5.1
+      },
+      {
+        "name": "Jhin",
+        "games": 69,
+        "winRate": 56.5,
+        "kda": 6.3
+      },
+      {
+        "name": "Aphelios",
+        "games": 65,
+        "winRate": 63.1,
+        "kda": 4.7
+      },
+      {
+        "name": "Lucian",
+        "games": 64,
+        "winRate": 73.4,
+        "kda": 4.2
+      },
+      {
+        "name": "Kalista",
+        "games": 48,
+        "winRate": 64.6,
+        "kda": 3.9
+      },
+      {
+        "name": "Caitlyn",
+        "games": 47,
+        "winRate": 76.6,
+        "kda": 5.5
+      },
+      {
+        "name": "Ashe",
+        "games": 44,
+        "winRate": 63.6,
+        "kda": 3.7
+      },
+      {
+        "name": "Jinx",
+        "games": 44,
+        "winRate": 70.5,
+        "kda": 5.9
+      },
+      {
+        "name": "Senna",
+        "games": 42,
+        "winRate": 76.2,
+        "kda": 6.2
+      }
+    ]
+  },
+  "recent": [
+    {
+      "date": "2026-10-31",
+      "champion": "Caitlyn",
+      "win": false,
+      "kda": "2/2/1",
+      "dpm": 331,
+      "match": "HLE vs BLG",
+      "tournament": "Worlds 2026 Main Event"
+    },
+    {
+      "date": "2026-10-31",
+      "champion": "Corki",
+      "win": false,
+      "kda": "7/2/8",
+      "dpm": 696,
+      "match": "HLE vs BLG",
+      "tournament": "Worlds 2026 Main Event"
+    },
+    {
+      "date": "2026-10-30",
+      "champion": "Lucian",
+      "win": true,
+      "kda": "10/1/3",
+      "dpm": 735,
+      "match": "HLE vs G2 Esports",
+      "tournament": "Worlds 2026 Main Event"
+    },
+    {
+      "date": "2026-10-30",
+      "champion": "Corki",
+      "win": true,
+      "kda": "1/2/13",
+      "dpm": 720,
+      "match": "HLE vs G2 Esports",
+      "tournament": "Worlds 2026 Main Event"
+    },
+    {
+      "date": "2026-10-25",
+      "champion": "Kalista",
+      "win": false,
+      "kda": "0/6/2",
+      "dpm": 458,
+      "match": "HLE vs IG",
+      "tournament": "Worlds 2026 Main Event"
+    },
+    {
+      "date": "2026-10-24",
+      "champion": "Jhin",
+      "win": false,
+      "kda": "1/1/2",
+      "dpm": 452,
+      "match": "HLE vs Gen.G",
+      "tournament": "Worlds 2026 Main Event"
+    }
+  ]
+}
