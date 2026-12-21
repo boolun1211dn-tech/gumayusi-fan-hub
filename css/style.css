@@ -83,7 +83,13 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .st{background:var(--panel);border-left:5px solid var(--orange);padding:12px 14px}
 .st small{display:block;font:700 14px var(--mono);letter-spacing:.1em;color:var(--muted)}
 .st b{display:block;font:700 2.7rem/1.05 var(--display)}
-.st span{font-size:12.5px;color:var(--muted)}
+.st span{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:4px;font-size:13px;color:var(--muted)}
+.st em{font-style:normal}
+/* nhãn đội: giải giành được cùng đội nào */
+.tm{font:700 13px/1.35 var(--display);letter-spacing:.05em;padding:1px 7px;white-space:nowrap}
+.tm.t1{background:#e4002b;color:#fff}
+.tm.hle{background:var(--orange);color:var(--ink)}
+.tm.kor{background:#1d4ed8;color:#fff}
 .status27{background:var(--ink);color:#fff;padding:14px 18px 16px;border-left:5px solid var(--orange)}
 .s-h{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
 .s-k{font:700 14px var(--mono);letter-spacing:.14em;color:#f9a66b}

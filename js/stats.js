@@ -21,7 +21,7 @@
     CHAMPS.length=0; c.champs.forEach(o=>{ const id=idOf(o.name); if(!CNAME[id]&&o.name!==id) CNAME[id]=o.name; CHAMPS.push({n:id,g:o.games,wr:o.winRate,kda:o.kda}); });
     renderChampTable();
     const hero=[...document.querySelectorAll(".herobar .st")].find(s=>/TỈ LỆ THẮNG/.test(s.textContent));
-    if(hero){ hero.querySelector("b").textContent=vn1(c.winRate,1)+"%"; hero.querySelector("span").textContent=c.games+" ván"; }
+    if(hero){ hero.querySelector("b").textContent=vn1(c.winRate,1)+"%"; setText("heroGames",c.games+" ván"); }
     const R=j.recent||[], lm=document.getElementById("lastMatch"), box=document.getElementById("recent");
     if(lm&&R[0]){ const r=R[0]; lm.textContent=""; lm.appendChild(el("small",null,"VÁN GẦN NHẤT")); const p=el("p"); p.append(el("b",null,`${r.tournament.replace(" Main Event","")} · ${day(r.date)}`), `${r.win?"Thắng":"Thua"} ${opp(r.match)} · ${r.champion} ${r.kda}`); lm.appendChild(p); }
     if(box&&R.length){ box.textContent=""; const hd=el("div","hd"); hd.append(el("h3",null,"6 VÁN GẦN NHẤT"), el("span",null,"gol.gg")); box.appendChild(hd);
