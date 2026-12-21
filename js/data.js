@@ -51,7 +51,7 @@ const YEARS=[
   {y:2023,team:"T1",c:"t1",role:"Xạ thủ chính",roster:["Zeus","Oner","Faker","Gumayusi","Keria"],items:["Vô địch Worlds (3–0 WBG)","LCK Bot of the Year","All-Pro 1st Team Mùa Xuân, Gold King","Pentakill Zeri vs BRION"]},
   {y:2024,team:"T1",c:"t1",role:"Xạ thủ chính",roster:["Zeus","Oner","Faker","Gumayusi","Keria"],items:["Vô địch Worlds (3–2 BLG)","Vô địch Esports World Cup","LCK Bot of the Year, All-Pro 3rd Team"]},
   {y:2025,team:"T1",c:"t1",role:"Xạ thủ chính",roster:["Doran","Oner","Faker","Gumayusi","Keria"],items:["Vô địch Worlds (3–2 KT), Finals MVP","LCK Bot of the Year, All-Pro 3rd Team","Rời T1 ngày 17/11, gia nhập HLE ngày 23/11","Pentakill Varus vs Dplus KIA (KeSPA Cup, cùng HLE)"]},
-  {y:2026,team:"Hanwha Life Esports",c:"hle",role:"Xạ thủ chính",roster:["Zeus","Kanavi","Zeka","Gumayusi","Delight"],items:["Vô địch MSI (3–2 BLG)","HCV Asian Games","Á quân LCK, All-Pro 3rd Team","Tứ kết EWC, Swiss Stage Worlds (2–3)"]}
+  {y:2026,team:"Hanwha Life Esports",c:"hle",role:"Xạ thủ chính",roster:["Zeus","Kanavi","Zeka","Gumayusi","Delight"],items:["Vô địch MSI (3–2 BLG)","HCV Asian Games","Á quân LCK, All-Pro 3rd Team","Giải Nhân khí High1 Esports Awards","Tứ kết EWC, Swiss Stage Worlds (2–3)"]}
 ];
 /* Tổng hợp năm 2026 của @gumano.gacha (Threads), đã đối chiếu số mạng với gol.gg */
 const Y26={

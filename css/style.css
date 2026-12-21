@@ -662,3 +662,6 @@ dialog.ytd::backdrop{background:rgba(8,8,10,.9)}
 .yt-sound{position:absolute;top:16px;right:max(16px,env(safe-area-inset-right,0px));z-index:5;display:inline-flex;align-items:center;gap:8px;background:rgba(15,15,16,.72);color:#fff;border:1px solid rgba(255,255,255,.3);font:700 16px var(--display);letter-spacing:.04em;padding:8px 14px;min-height:44px;cursor:pointer;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:background-color .2s,border-color .2s,color .2s}
 .yt-sound:hover{background:var(--orange);border-color:var(--orange);color:var(--ink)}
 .yt-sound[aria-pressed="true"]{background:var(--orange);border-color:var(--orange);color:var(--ink)}
+
+.news li b.aw{background:#8a5a00}
+.news li b.ev{background:#1d4ed8}

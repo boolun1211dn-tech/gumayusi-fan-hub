@@ -78,19 +78,19 @@ window.MEDIA={
   "83df74b7a15fb49ced0269914cd4b6c9": "media/83df74b7a15fb49ced0269914cd4b6c9.jpg",
   "194658b4b0a8fa726f1b9c173faf49db": "media/194658b4b0a8fa726f1b9c173faf49db.jpg",
   "c4ea3dae114c2df46770d62785aed986": "media/c4ea3dae114c2df46770d62785aed986.jpg",
-  "d0f1d7a950a226d9bef4c447680fa208": "media/d0f1d7a950a226d9bef4c447680fa208.jpg",
   "81bd7c2d345efd32f10fdcbbc0a6b71f": "media/81bd7c2d345efd32f10fdcbbc0a6b71f.jpg",
   "1cb19a9c690d4f63d7b3d724119472e4": "media/1cb19a9c690d4f63d7b3d724119472e4.jpg",
   "83999beec426cfbf4a8c8dc87ee89b4e": "media/83999beec426cfbf4a8c8dc87ee89b4e.jpg",
   "37b9967e98d2faba2747d311884c1f39": "media/37b9967e98d2faba2747d311884c1f39.jpg",
-  "5b8af5ed34de2200cb48085956d7bf02": "media/5b8af5ed34de2200cb48085956d7bf02.jpg",
   "488191feaed4243032ea150eb5d9564f": "media/488191feaed4243032ea150eb5d9564f.jpg",
   "fd5b9026d501a49f35a4b5094a73b000": "media/fd5b9026d501a49f35a4b5094a73b000.jpg",
-  "ef9dff8762d50886e3c2b0cdf74b298b": "media/ef9dff8762d50886e3c2b0cdf74b298b.jpg",
   "48c55400b785ce58e6b925eebfa8ab19": "media/48c55400b785ce58e6b925eebfa8ab19.jpg",
-  "5a07367f89bdd8fe48bfbc7973a653db": "media/5a07367f89bdd8fe48bfbc7973a653db.jpg",
   "e8f15826afbbb50dacdaca669025d6d6": "media/e8f15826afbbb50dacdaca669025d6d6.jpg",
-  "c2bff22e450f055646dab3bbb627112e": "media/c2bff22e450f055646dab3bbb627112e.jpg"
+  "c2bff22e450f055646dab3bbb627112e": "media/c2bff22e450f055646dab3bbb627112e.jpg",
+  "7eab58704a233c8b7c4c6a20dd645e05": "media/7eab58704a233c8b7c4c6a20dd645e05.jpg",
+  "d5415e978d22ab3823984cc086d5dd37": "media/d5415e978d22ab3823984cc086d5dd37.jpg",
+  "ee286ea3544f720b23186e115d046ecf": "media/ee286ea3544f720b23186e115d046ecf.jpg",
+  "b0495b78b1e6b1b8142e65528ba09e04": "media/b0495b78b1e6b1b8142e65528ba09e04.jpg"
 };
 window.STATIC={
   "photos": {
@@ -420,7 +420,7 @@ window.STATIC={
       "assetId": "c4ea3dae114c2df46770d62785aed986"
     },
     "Jinx": {
-      "assetId": "d0f1d7a950a226d9bef4c447680fa208",
+      "assetId": "7eab58704a233c8b7c4c6a20dd645e05",
       "skin": "T1 Jinx",
       "tileId": "6806c985ba098aa76f78989b20471eed"
     },
@@ -459,7 +459,7 @@ window.STATIC={
       "assetId": "37b9967e98d2faba2747d311884c1f39"
     },
     "MissFortune": {
-      "assetId": "5b8af5ed34de2200cb48085956d7bf02",
+      "assetId": "d5415e978d22ab3823984cc086d5dd37",
       "skin": "MVP T1 Miss Fortune",
       "tileId": "d935b862a239992f30f108e90ac2462f"
     },
@@ -470,7 +470,7 @@ window.STATIC={
       "assetId": "fd5b9026d501a49f35a4b5094a73b000"
     },
     "Varus": {
-      "assetId": "ef9dff8762d50886e3c2b0cdf74b298b",
+      "assetId": "ee286ea3544f720b23186e115d046ecf",
       "skin": "T1 Varus",
       "tileId": "e819eb06e969a22bc363bd74095f32a0"
     },
@@ -478,7 +478,7 @@ window.STATIC={
       "assetId": "48c55400b785ce58e6b925eebfa8ab19"
     },
     "Yunara": {
-      "assetId": "5a07367f89bdd8fe48bfbc7973a653db",
+      "assetId": "b0495b78b1e6b1b8142e65528ba09e04",
       "skin": "T1 Yunara",
       "tileId": "7179b3919ceadcae8eb13bad8c8d7de1"
     },
