@@ -4,6 +4,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;0,800;1,700;1,800&family=Nunito:wght@400;600;700;800&display=swap">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/night.css">
 <link rel="stylesheet" href="css/motion.css">
 </head><body>
 
@@ -87,6 +88,7 @@
 </section>
 
 <section class="era" id="y2027" aria-labelledby="eraWord">
+  <div class="moon" aria-hidden="true"><b></b><u></u><u></u></div>
   <div class="wrap era-in">
     <div class="era-head">
       <small>MÙA GIẢI 2027 · HANWHA LIFE ESPORTS</small>
@@ -173,6 +175,10 @@
       <p class="src">Nguồn: <a href="https://x.com/HLEofficial" target="_blank" rel="noopener">HLE trên X</a> · <a href="https://www.inven.co.kr/webzine/news/?news=324770" target="_blank" rel="noopener">Inven</a> · <a href="https://www.etoday.co.kr/news/view/2661892" target="_blank" rel="noopener">eToday</a> · <a href="https://sports.news.nate.com/view/20261204n27505" target="_blank" rel="noopener">JTBC</a></p>
     </div>
   </div>
+  <div class="off" id="official" hidden>
+    <div class="off-h"><h3>Mới từ kênh chính thức</h3><span>Tự cập nhật từ YouTube của Guma, HLE, LCK, LoL Esports</span></div>
+    <ul class="off-l" id="offList"></ul>
+  </div>
 </section>
 <main class="wrap">
   <section id="season">
@@ -233,12 +239,12 @@
     <p class="livebar" id="liveBar" role="status" hidden></p>
     <div class="kpis">
       <div class="kpi cut"><small>SỐ VÁN</small><b id="kGames">859</b><span id="kWL">552 thắng · 307 thua</span></div>
-      <div class="kpi cut"><small>TỈ LỆ THẮNG</small><b id="kWR">64,3%</b><div class="m"><i id="kWRbar" style="width:64.3%"></i></div></div>
+      <div class="kpi cut has-ring"><div><small>TỈ LỆ THẮNG</small><b id="kWR">64,3%</b></div><i class="ring" id="kWRring" style="--p:64.3" aria-hidden="true"></i></div>
       <div class="kpi cut"><small>KDA</small><b id="kKDA">4,5</b><span id="kKDAsub">Trung bình mọi ván</span></div>
       <div class="kpi cut"><small>SÁT THƯƠNG / PHÚT</small><b id="kDPM">657,3</b><span id="kDPMsub">26,7% sát thương của đội</span></div>
     </div>
     <div class="minis">
-      <div><small>Tham gia hạ gục</small><b id="kKP">66,8%</b></div>
+      <div class="has-ring"><span><small>Tham gia hạ gục</small><b id="kKP">66,8%</b></span><i class="ring" id="kKPring" style="--p:66.8" aria-hidden="true"></i></div>
       <div><small>Lính / phút</small><b id="kCS">9,7</b></div>
       <div><small>Vàng / phút</small><b id="kGold">464</b></div>
       <div><small>Tầm nhìn / phút</small><b id="kVS">1,41</b></div>
@@ -343,8 +349,15 @@
   </section>
 </main>
 
+<nav class="dock" aria-label="Điều hướng nhanh">
+  <a href="#top"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/></svg>Đầu trang</a>
+  <a href="#fan"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg>Góc fan</a>
+  <a href="#titles"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 5H3c0 4 2 6 4.5 6M17 5h4c0 4-2 6-4.5 6M12 14v4M8 21h8"/></svg>Danh hiệu</a>
+  <a href="#stats"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg>Chỉ số</a>
+  <a href="#gallery"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.6"/><path d="m4 18 5-5 4 4 3-3 4 4"/></svg>Ảnh</a>
+</nav>
 <button class="totop" id="toTop" type="button" aria-label="Lên đầu trang"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="m18 15-6-6-6 6"/></svg></button>
-<footer><div class="wrap"><span>Trang fan không chính thức · Dữ liệu tổng hợp đến 24/11/2026</span><span>Ảnh do chủ trang tự tải lên</span></div></footer>
+<footer><div class="wrap"><span>Trang fan không chính thức · Số liệu và video tự cập nhật từ gol.gg, YouTube chính thức, lolesports.com</span><span>Ảnh do chủ trang tự tải lên</span></div></footer>
 <input type="file" id="filePick" accept="image/png,image/jpeg,image/webp,image/gif" hidden>
 <input type="file" id="galPick" accept="image/png,image/jpeg,image/webp,image/gif" multiple hidden>
 <input type="file" id="vidPick" accept="video/mp4,video/webm" hidden>
@@ -400,7 +413,8 @@
   </div>
 </dialog>
 
-<dialog class="ytd" id="ytDlg" aria-label="Video HLE OFFICIAL #5"><div class="yt-frame"></div><button class="yt-close" type="button">Đóng video</button></dialog>
+<dialog class="ytd" id="ytDlg" aria-label="Xem video"><div class="yt-frame"></div><button class="yt-close" type="button">Đóng video</button></dialog>
+<script src="js/sky.js"></script>
 <script src="js/content.js"></script>
 <script src="js/video.js"></script>
 <script src="js/stats.js"></script>
@@ -410,6 +424,7 @@
 <script src="js/gallery.js"></script>
 <script src="js/status.js"></script>
 <script src="js/app.js"></script>
+<script src="js/official.js"></script>
 <script src="js/motion.js"></script>
 
 </body></html>

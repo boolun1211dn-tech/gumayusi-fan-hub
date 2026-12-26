@@ -25,6 +25,8 @@ npm run update-stats   # đọc lại số liệu từ gol.gg vào data/stats.js
 | Trận đấu 2026, pentakill, debut, từng năm sự nghiệp | `js/data.js` |
 | Chú thích ảnh, ảnh của từng ô, tình trạng 2027 | `js/content.js` (ảnh nằm trong `media/`) |
 | Video đầu trang | `js/video.js` |
+| Nền đêm, thẻ kính, vòng chỉ số | `css/night.css`, `js/sky.js` (bỏ dòng nạp `night.css` là về giao diện sáng) |
+| Video mới, trận tiếp theo | không sửa tay, GitHub tự chạy 3 giờ một lần hoặc `npm run update-official` |
 | Chỉ số sự nghiệp, 6 ván gần nhất | không sửa tay, chạy `npm run update-stats` |
 
 Đẩy lên nhánh `main` là GitHub Pages tự cập nhật sau khoảng một phút.

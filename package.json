@@ -5,6 +5,7 @@
   "engines": { "node": ">=20" },
   "scripts": {
     "dev": "node scripts/dev.mjs",
+    "update-official": "node scripts/update-official.mjs",
     "update-stats": "node scripts/update-stats.mjs"
   }
 }

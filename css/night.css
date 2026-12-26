@@ -1,0 +1,146 @@
+/* Giao diện đêm: nền sao, trăng vàng, thẻ kính bo góc, vòng chỉ số. Nạp sau style.css.
+   Bỏ dòng <link> tới file này trong index.html là trang về giao diện sáng cũ. */
+:root{
+  --paper:#080912; --text:#f4f1ec; --muted:#b3b1c4; --line:rgba(255,255,255,.12);
+  --ink:#0c0d18; --ink-2:#14162a; --panel:rgba(24,26,46,.78);
+  --glass:linear-gradient(160deg,rgba(44,47,80,.72),rgba(18,20,38,.82)); --glow:rgba(243,112,33,.38);
+  --orange-ink:#ff9d5c; --orange-soft:rgba(243,112,33,.18); --gold:#f0c667; --green:#4ade80; --red:#ff7b81;
+  --r:16px; --r2:10px; --cut:0px;
+}
+html{color-scheme:dark;background:var(--paper)}
+body{background:none;color:var(--text)}
+
+/* bầu trời */
+#sky{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden;background:
+  radial-gradient(ellipse 90% 45% at 50% 108%,rgba(243,112,33,.34),rgba(150,50,60,.16) 45%,transparent 75%),
+  radial-gradient(ellipse 60% 50% at 88% 8%,rgba(70,66,150,.36),transparent 70%),
+  radial-gradient(ellipse 55% 50% at 5% 45%,rgba(48,56,120,.3),transparent 70%),#080912}
+#sky canvas{position:absolute;inset:0;width:100%;height:100%}
+#sky i{position:absolute;width:170px;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,#ffd9a0);opacity:0;rotate:145deg}
+
+/* thanh trên */
+.topbar{background:rgba(9,10,20,.9);border-bottom:1px solid var(--line)}
+@media (min-width:861px){.topbar{background:rgba(9,10,20,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}}
+.menu.open{background:#0c0d18}
+
+/* thẻ kính */
+.st,.fc,.award,.lift,.debut,.event,.recent,.board,.minis,.pl,.ff,.lk,.kpi,.quote,.y26,.cup,.skin,.pk,.yearcard,.status27,.r27{border:1px solid var(--line);border-radius:var(--r);background:var(--glass);box-shadow:0 10px 30px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.07)}
+.cup,.skin,.pk,.lift,.event,.board,.recent,.debut,.minis,.yearcard,.gt{overflow:hidden}
+.kpi.cut,.cup.cut{clip-path:none}
+.kpi{padding-bottom:16px}.cup .body{padding-bottom:18px}
+.st{border-left:3px solid var(--orange)}
+.fc,.ff,.pl{border-top:1px solid var(--line)}
+.quote{border-left:3px solid var(--orange)}
+.cup.major{box-shadow:0 10px 30px rgba(0,0,0,.28),inset 0 3px 0 var(--orange)}
+.pl.me,.kpi:nth-child(2),.fc-bday{border-color:rgba(243,112,33,.55);box-shadow:0 0 26px rgba(243,112,33,.2),inset 0 1px 0 rgba(255,255,255,.1)}
+.pl.me,.fc-bday{background:linear-gradient(160deg,rgba(243,112,33,.3),rgba(28,18,30,.85))}
+.pl.coach{border-top-color:var(--gold)}
+.award{border-radius:999px;padding:6px 14px}
+.gt{border-radius:12px}
+
+/* khối nhỏ trong thẻ */
+.cd div,.y26-n,.y26-f div,.p7,.yc-r li,.db-k span{background:rgba(255,255,255,.07);border-radius:var(--r2)}
+.y26-n{border-left-width:3px}.p7{border-top-width:2px}
+.p7.me{background:linear-gradient(150deg,#ff9a4d,var(--orange));box-shadow:0 0 24px var(--glow)}
+.yearcard.hle .yc-r li.me{background:var(--orange)}.yearcard.t1 .yc-r li.me{background:#e4002b}.db-k .kda{background:var(--gold)}
+.db-lu li,.ev-sum span{background:rgba(255,255,255,.08);border-radius:7px}
+.db-lu li.me{background:#e4002b}
+.ev-sum .kda{background:rgba(240,198,103,.16);color:var(--gold)}
+.s-info{background:rgba(255,255,255,.035)}
+.gm{background:rgba(255,255,255,.045);border-radius:var(--r2)}
+.ch{border-radius:8px;border-color:rgba(255,255,255,.18)}
+.tm,.bt,.tg,.fmvp,.s-pill,.pk-st span,.news li b{border-radius:5px}
+.sc{border-radius:8px}.res{border-radius:8px}
+.sc.w,.res.win{background:rgba(240,198,103,.16);color:var(--gold)}
+.sc.l,.res.out{background:rgba(255,90,100,.16);color:#ff9a9f}
+.recent .hd,.board .hd{background:rgba(255,255,255,.05);border-bottom:1px solid var(--line)}
+.yearcard.t1{background:linear-gradient(110deg,rgba(228,0,43,.24),rgba(18,20,38,.85) 60%)}
+.yearcard.hle{background:linear-gradient(110deg,rgba(243,112,33,.28),rgba(18,20,38,.85) 60%)}
+.yearcard{border-left-width:4px}
+.db-l{background:linear-gradient(160deg,rgba(228,0,43,.26),transparent);border-left-width:4px}
+.skin-img,.pk-art,.pk-noart{background-color:#14162a}
+
+/* chữ và nút trên nền tối */
+.soc a,.tn-b,.tab,.lk{color:var(--text)}
+.soc a{border-radius:var(--r2);background:rgba(255,255,255,.04)}
+.soc a:hover,.lk:hover{background:rgba(243,112,33,.14);border-color:var(--orange)}
+.lk .ib{border-radius:var(--r2);background:rgba(255,255,255,.1)}.lk .ib.yt{background:var(--live)}
+.tab{border-radius:999px;background:rgba(255,255,255,.06)}
+.tab:hover{border-color:var(--orange)}
+.tab[aria-pressed="true"]{background:var(--orange);border-color:var(--orange);color:var(--ink)}
+.tn-dot{background:var(--ink)}
+.tn.hle .tn-b[aria-selected="true"] .tn-dot{border-color:#fff;box-shadow:0 0 18px var(--orange)}
+.tn.t1 .tn-b[aria-selected="true"] .tn-dot{border-color:#fff;box-shadow:0 0 18px #e4002b}
+.livebar .dot{background:var(--green)}
+.yt-btn{border-radius:999px;padding-right:24px}.yt-sound{border-radius:999px}
+.totop{border-radius:50%;box-shadow:0 0 22px var(--glow)}
+.lb-btn,.yt-close{border-radius:var(--r2)}
+.empty{border-radius:var(--r2)}
+footer{background:rgba(9,10,20,.7);border-top:1px solid var(--line)}
+
+/* tiêu đề mục */
+.lower .k{border-radius:10px 0 0 10px;box-shadow:0 0 22px var(--glow)}
+.lower h2{background:linear-gradient(90deg,rgba(243,112,33,.32),rgba(255,255,255,.07) 70%)}
+
+/* đầu trang hoà vào bầu trời; 2027 có trăng vàng và quỹ đạo */
+.scorestrip{background:rgba(9,10,20,.6)!important}
+.era{position:relative;overflow:hidden;border-width:1px;border-color:var(--line);background:radial-gradient(ellipse at 85% 0%,rgba(243,112,33,.3),transparent 55%),rgba(8,9,18,.55)}
+.era-in{position:relative}
+.moon{position:absolute;right:max(24px,calc(50% - 570px));top:26px;width:150px;height:150px;pointer-events:none}
+.moon b{position:absolute;inset:14px;border-radius:50%;box-shadow:inset -17px 9px 0 -1px #ffdf9b;filter:drop-shadow(0 0 16px rgba(255,190,90,.75));rotate:18deg}
+.moon u{position:absolute;inset:-14px;border:1px solid rgba(240,198,103,.4);border-radius:50%}
+.moon u::after{content:"";position:absolute;top:12%;left:12%;width:9px;height:9px;border-radius:50%;background:#ffd98a;box-shadow:0 0 12px #ffb14d}
+.moon u+u{inset:-42px;border-style:dashed;border-color:rgba(240,198,103,.2)}
+@media (max-width:860px){.moon{width:84px;height:84px;right:22px;top:20px;opacity:.75}.moon b{inset:8px;box-shadow:inset -10px 5px 0 -1px #ffdf9b}.moon u+u{display:none}.era-head small{display:block;max-width:calc(100% - 100px)}}
+
+/* thanh và vòng chỉ số */
+.bar{height:12px;background:rgba(255,255,255,.08);border-radius:99px}
+.bar i{border-radius:99px;background:linear-gradient(90deg,#c2410c,var(--orange) 55%,#ffc46b);box-shadow:0 0 12px var(--glow)}
+@property --p{syntax:"<number>";inherits:false;initial-value:0}
+.ring{--p:0;--w:9px;flex:none;width:78px;aspect-ratio:1;border-radius:50%;background:conic-gradient(#ffc46b,var(--orange) calc(var(--p)*1%),rgba(255,255,255,.1) 0);-webkit-mask:radial-gradient(closest-side,transparent calc(100% - var(--w)),#000 calc(100% - var(--w) + 1px));mask:radial-gradient(closest-side,transparent calc(100% - var(--w)),#000 calc(100% - var(--w) + 1px))}
+.kpi.has-ring,.minis .has-ring{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.minis .ring{width:44px;--w:6px}
+
+/* mới từ kênh chính thức */
+.off{margin-top:22px}
+.off-h{display:flex;align-items:baseline;justify-content:space-between;gap:6px 16px;flex-wrap:wrap;margin-bottom:10px}
+.off-h h3{font-size:1.5rem;text-transform:uppercase}
+.off-h span{font-size:13.5px;color:var(--muted)}
+.off-l{list-style:none;margin:0;padding:4px 2px 14px;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,calc((100% - 42px)/4));gap:14px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-color:var(--orange) transparent;scrollbar-width:thin}
+.vd{scroll-snap-align:start;display:flex;flex-direction:column;width:100%;height:100%;padding:0;text-align:left;font:inherit;color:var(--text);cursor:pointer;overflow:hidden;border:1px solid var(--line);border-radius:var(--r);background:var(--glass);transition:border-color .2s,box-shadow .2s}
+.vd:hover,.vd:focus-visible{border-color:var(--orange);box-shadow:0 0 22px rgba(243,112,33,.3)}
+.vd-t{position:relative;display:block;width:100%;aspect-ratio:16/9;background:#14162a;overflow:hidden}
+.vd-t img{width:100%;height:100%;object-fit:cover;display:block}
+.vd-t .ic{position:absolute;right:10px;bottom:10px;width:38px;height:38px;padding:10px;border-radius:50%;background:var(--live);color:#fff;fill:#fff}
+.vd-t em{position:absolute;left:10px;top:10px;font:700 13px var(--display);letter-spacing:.05em;background:var(--orange);color:var(--ink);padding:1px 8px;border-radius:5px}
+.vd-b{display:grid;gap:4px;padding:10px 14px 14px;align-content:start}
+.vd-b small{font:700 14px var(--display);letter-spacing:.04em;color:var(--orange-ink)}
+.vd-b b{font-weight:700;font-size:15px;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+/* thanh điều hướng dưới, chỉ có trên điện thoại */
+.dock{display:none}
+@media (max-width:860px){
+  .dock{position:fixed;z-index:35;left:12px;right:12px;bottom:calc(10px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:repeat(5,1fr);gap:2px;padding:6px;border:1px solid rgba(255,255,255,.16);border-radius:20px;background:rgba(14,15,28,.93);box-shadow:0 10px 30px rgba(0,0,0,.5)}
+  .dock a{display:grid;justify-items:center;align-content:center;gap:2px;min-height:50px;border-radius:14px;color:#c9c7d6;text-decoration:none;font:600 13px/1.1 var(--display)}
+  .dock .ic{width:21px;height:21px}
+  .dock a[aria-current]{background:rgba(243,112,33,.2);color:#ffb27d;box-shadow:inset 0 0 0 1px rgba(243,112,33,.6),0 0 16px rgba(243,112,33,.3)}
+  .totop{bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+  footer{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+  .off-l{grid-auto-columns:76%}
+}
+
+@media screen and (prefers-reduced-motion:no-preference){
+  #sky i{animation:meteor 11s linear infinite}
+  #sky i:nth-of-type(2){animation-duration:17s;animation-delay:5s}
+  #sky i:nth-of-type(3){animation-duration:23s;animation-delay:9s}
+  #sky canvas+canvas{animation:twinkle 5s ease-in-out infinite alternate}
+  .moon u{animation:orbit 26s linear infinite}
+  .moon u+u{animation-duration:60s;animation-direction:reverse}
+  .rv.in .ring{animation:ring 1.2s cubic-bezier(.16,1,.3,1) .2s backwards}
+  .vd-t img{transition:transform .6s cubic-bezier(.16,1,.3,1)}.vd:hover img{transform:scale(1.05)}
+}
+@keyframes meteor{0%{opacity:0;transform:translateX(0)}1%{opacity:.9}8%{opacity:0;transform:translateX(620px)}100%{opacity:0;transform:translateX(620px)}}
+@keyframes twinkle{from{opacity:.25}to{opacity:1}}
+@keyframes orbit{to{rotate:360deg}}
+@keyframes ring{from{--p:0}}
+@media print{#sky,.dock{display:none}}

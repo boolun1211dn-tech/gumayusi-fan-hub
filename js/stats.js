@@ -15,7 +15,7 @@
   function apply(j){
     const c=j.career;
     setText("kGames",String(c.games)); setText("kWL",`${c.wins} thắng · ${c.losses} thua`);
-    setText("kWR",vn1(c.winRate,1)+"%"); const b=document.getElementById("kWRbar"); if(b) b.style.width=c.winRate+"%";
+    setText("kWR",vn1(c.winRate,1)+"%"); const ring=(id,v)=>{ const r=document.getElementById(id); if(r) r.style.setProperty("--p",v); }; ring("kWRring",c.winRate); ring("kKPring",c.kp);
     setText("kKDA",vn1(c.kda,1)); setText("kDPM",vn1(c.dpm,1)); setText("kDPMsub",vn1(c.dmgPct,1)+"% sát thương của đội");
     setText("kKP",vn1(c.kp,1)+"%"); setText("kCS",vn1(c.csm,1)); setText("kGold",String(c.gpm)); setText("kVS",vn1(c.vspm,2));
     CHAMPS.length=0; c.champs.forEach(o=>{ const id=idOf(o.name); if(!CNAME[id]&&o.name!==id) CNAME[id]=o.name; CHAMPS.push({n:id,g:o.games,wr:o.winRate,kda:o.kda}); });

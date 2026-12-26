@@ -48,7 +48,8 @@ document.addEventListener("DOMContentLoaded",()=>{
     new IntersectionObserver(([e])=>{ if(!e.isIntersecting&&!soundOn){ away=true; yt("pauseVideo"); } else if(e.isIntersecting&&away){ away=false; yt("playVideo"); } }).observe(poster); }
   const btn=document.querySelector(".yt-btn"), dlg=document.getElementById("ytDlg");
   if(btn&&dlg){
-    btn.addEventListener("click",e=>{ e.preventDefault(); muteBg(); dlg.querySelector(".yt-frame").innerHTML=`<iframe src="https://www.youtube.com/embed/${YT_ID}?autoplay=1&rel=0" title="HLE OFFICIAL #5" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`; dlg.showModal(); });
+    window.playYT=(id,title)=>{ muteBg(); const p=document.createElement("iframe"); p.src=`https://www.youtube.com/embed/${id}?autoplay=1&rel=0`; p.title=title; p.allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"; p.referrerPolicy="strict-origin-when-cross-origin"; p.allowFullscreen=true; dlg.querySelector(".yt-frame").replaceChildren(p); dlg.showModal(); };
+    btn.addEventListener("click",e=>{ e.preventDefault(); window.playYT(YT_ID,"HLE OFFICIAL #5"); });
     const close=()=>{ dlg.close(); };
     dlg.querySelector(".yt-close").addEventListener("click",close);
     dlg.addEventListener("click",e=>{ if(e.target===dlg) close(); });

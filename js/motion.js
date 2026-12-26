@@ -6,6 +6,8 @@
   const bar=document.querySelector(".topbar"), menu=document.getElementById("menu");
   const prog=el("div","prog"); prog.setAttribute("aria-hidden","true"); bar.appendChild(prog);
   const links=[...menu.querySelectorAll('a[href^="#"]')].map(a=>({a,s:document.getElementById(a.hash.slice(1))})).filter(x=>x.s);
+  /* thanh dưới trên điện thoại: chỉ có 5 mục nên lấy mục gần nhất phía trên */
+  const dock=[...document.querySelectorAll(".dock a")].map(a=>({a,s:document.getElementById(a.hash.slice(1))})).filter(x=>x.s); let dk=null;
   let cur=null, busy=false;
   function onScroll(){
     busy=false;
@@ -13,6 +15,8 @@
     prog.style.transform=`scaleX(${max>0?Math.min(1,scrollY/max):0})`;
     let now=null; links.forEach(x=>{ if(x.s.getBoundingClientRect().top<=innerHeight*.35) now=x; });
     if(max>0&&scrollY>=max-2&&links.length) now=links[links.length-1];
+    let dn=null; dock.forEach(x=>{ if(x.s.getBoundingClientRect().top<=innerHeight*.35) dn=x; });
+    if(dn!==dk){ if(dk) dk.a.removeAttribute("aria-current"); dk=dn; if(dk) dk.a.setAttribute("aria-current","true"); }
     if(now!==cur){
       if(cur) cur.a.removeAttribute("aria-current");
       cur=now;
@@ -45,7 +49,7 @@
     },delay+i*330));
   }
 
-  const NUM=".st>b,.kpi>b,.minis b,.y26-n>b";
+  const NUM=".st>b,.kpi b,.minis b,.y26-n>b";
   const io=new IntersectionObserver(es=>{
     let n=0;
     es.forEach(e=>{
@@ -60,7 +64,7 @@
     });
   },{rootMargin:"0px 0px -8% 0px",threshold:0});
 
-  const BLOCKS=[".sec-h",".st",".era-head",".status27",".r27",".fc",".quote",".y26",".event",".roster .pl",".cup",".award",".skin",".debut",".tl-wrap",".yearcard",".kpi",".minis>div",".board",".pk",".lift",".gt",".lk",".ff"].join(",");
+  const BLOCKS=[".sec-h",".st",".era-head",".status27",".r27",".fc",".off",".quote",".y26",".event",".roster .pl",".cup",".award",".skin",".debut",".tl-wrap",".yearcard",".kpi",".minis>div",".board",".pk",".lift",".gt",".lk",".ff"].join(",");
   /* chờ một nhịp để ảnh và thư viện dựng xong rồi mới gắn */
   setTimeout(()=>document.querySelectorAll(BLOCKS).forEach(x=>{
     const r=x.getBoundingClientRect(); if(!r.height||r.top<innerHeight*.92) return;
