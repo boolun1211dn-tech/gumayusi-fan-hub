@@ -413,7 +413,7 @@ dialog.ed::backdrop{background:rgba(8,8,10,.82)}
 .pk-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 15%;z-index:-2}
 .pk-n{position:absolute;top:8px;right:12px;font:800 3.4rem/1 var(--display);color:rgba(255,255,255,.22)}
 .pk-b{padding:16px 16px 18px;display:grid;gap:6px}
-.pk-b small{font:600 14px var(--mono);letter-spacing:.06em;color:#f9a66b}
+.pk-b small{padding-right:54px;font:600 14px var(--mono);letter-spacing:.06em;color:#f9a66b}
 .pk-word{font:italic 800 2.3rem/1 var(--display);letter-spacing:.02em}
 .pk-line{display:flex;align-items:center;gap:8px;font:700 18px var(--display)}
 .pk-vs{font:700 1.25rem/1.1 var(--display);text-transform:uppercase}

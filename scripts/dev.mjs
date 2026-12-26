@@ -38,6 +38,8 @@ server.listen(PORT, "127.0.0.1", () => console.log(`Trang đang chạy: http://l
 let timer;
 fs.watch(ROOT, { recursive: true }, (_, name) => {
   if (!name || /^(\.git|node_modules)([\\/]|$)/.test(name)) return;
+  /* Windows báo cả khi file chỉ được đọc (cuộn tới ảnh mới), nên xem giờ sửa: chỉ tải lại nếu vừa lưu */
+  try { const s = fs.statSync(path.join(ROOT, name)); if (s.isDirectory() || Date.now() - s.mtimeMs > 3000) return; } catch { /* file vừa bị xoá: vẫn tải lại */ }
   clearTimeout(timer);
   timer = setTimeout(() => clients.forEach(c => c.write("data: 1\n\n")), 120);
 });

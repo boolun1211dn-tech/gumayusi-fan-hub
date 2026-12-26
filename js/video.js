@@ -43,6 +43,9 @@ document.addEventListener("DOMContentLoaded",()=>{
   sb.addEventListener("click",()=>{ soundOn=!soundOn; if(soundOn){ yt("unMute"); yt("setVolume",[100]); yt("playVideo"); } else { yt("mute"); } paintSound(); });
   if(!reduced){ poster.appendChild(sb); paintSound(); }
   const muteBg=()=>{ if(soundOn){ soundOn=false; yt("mute"); paintSound(); } };
+  /* cuộn qua đầu trang thì tạm dừng video nền cho nhẹ máy; đang bật tiếng thì để chạy tiếp */
+  if(!reduced&&"IntersectionObserver" in window){ let away=false;
+    new IntersectionObserver(([e])=>{ if(!e.isIntersecting&&!soundOn){ away=true; yt("pauseVideo"); } else if(e.isIntersecting&&away){ away=false; yt("playVideo"); } }).observe(poster); }
   const btn=document.querySelector(".yt-btn"), dlg=document.getElementById("ytDlg");
   if(btn&&dlg){
     btn.addEventListener("click",e=>{ e.preventDefault(); muteBg(); dlg.querySelector(".yt-frame").innerHTML=`<iframe src="https://www.youtube.com/embed/${YT_ID}?autoplay=1&rel=0" title="HLE OFFICIAL #5" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`; dlg.showModal(); });

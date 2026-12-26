@@ -21,6 +21,7 @@ npm run update-stats   # đọc lại số liệu từ gol.gg vào data/stats.js
 |---|---|
 | Chữ, bố cục, tin "Mới cập nhật", đội hình 2027 | `index.html` |
 | Màu, font, khoảng cách | `css/style.css` |
+| Hiệu ứng chuyển động | `css/motion.css`, `js/motion.js` |
 | Trận đấu 2026, pentakill, debut, từng năm sự nghiệp | `js/data.js` |
 | Chú thích ảnh, ảnh của từng ô, tình trạng 2027 | `js/content.js` (ảnh nằm trong `media/`) |
 | Video đầu trang | `js/video.js` |
