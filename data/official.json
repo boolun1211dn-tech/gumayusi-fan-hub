@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-26T07:51:20.865Z",
+  "updatedAt": "2026-12-27T13:59:10.412Z",
   "videos": [
+    {
+      "id": "tyRQSkiiHIw",
+      "title": "느리구나, 쓰러지는 것조차",
+      "at": "2026-12-27T09:25:45.000Z",
+      "channel": "Hanwha Life Esports",
+      "short": false
+    },
     {
       "id": "TPl1HG2WI1A",
       "title": "자객의 발톱 권은비",
@@ -40,13 +47,6 @@
       "id": "Ylr7Vth4Mqo",
       "title": "꿈꾸던 선수가 되었나요?｜2026 LCK 어워즈 비하인드 [4K]",
       "at": "2026-12-18T03:03:04.000Z",
-      "channel": "Hanwha Life Esports",
-      "short": false
-    },
-    {
-      "id": "YIImDLpAUV8",
-      "title": "팀워크에 의문을 두지 마라, 느끼면 된다",
-      "at": "2026-12-15T10:15:10.000Z",
       "channel": "Hanwha Life Esports",
       "short": false
     },
